@@ -33,9 +33,9 @@ More are on the way. See [docs.zooza.online/starter-apps](https://docs.zooza.onl
 
 ## What you don't have to build
 
-- **Business models:** terms, passes, memberships, pay-as-you-go, instalments, pro-rata pricing, sibling discounts.
+- **Business models:** terms, passes, memberships, pay-as-you-go, instalments, pro-rata pricing, one parent account for all their children.
 - **The awkward parts:** make-up sessions with rules, waiting lists, trials that turn into bookings.
-- **Payments:** Stripe, GoCardless direct debit and local gateways, with 0 % added on top of the gateway fee.
+- **Payments:** Stripe, GoCardless direct debit and local gateways. On your own gateway Zooza takes no cut.
 - **Invoicing and messaging:** accounting integrations, email, SMS and WhatsApp.
 - **Data:** GDPR consents, an audit log, and data hosted in the EU, UK or Asia.
 
