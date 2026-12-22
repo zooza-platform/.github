@@ -60,7 +60,7 @@ Read https://zooza.dev/llms.txt and https://docs.zooza.online/agent-setup.md fir
 | `llms.txt` | [zooza.dev/llms.txt](https://zooza.dev/llms.txt) · [docs.zooza.online/llms.txt](https://docs.zooza.online/llms.txt) |
 | OpenAPI 3.0 | [api.zooza.app/v3/openapi.json](https://api.zooza.app/v3/openapi.json) (EU; UK and Asia in the docs) |
 | Agent setup | [docs.zooza.online/agent-setup.md](https://docs.zooza.online/agent-setup.md) |
-| MCP server | `https://mcp.zooza.app/mcp`: run classes, bookings and attendance from Claude and other MCP clients. [Docs](https://docs.zooza.online/ai-assistants/) |
+| MCP server | `https://mcp.zooza.app/mcp`: run classes, bookings and attendance from Claude and other MCP clients. [Open source](https://github.com/zooza-dev/zooza-mcp-server) · [Docs](https://docs.zooza.online/ai-assistants/) · [zooza.online/mcp](https://www.zooza.online/mcp/) |
 
 ---
 
